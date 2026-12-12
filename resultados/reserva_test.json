@@ -1,0 +1,10 @@
+{
+  "creado_utc": "2026-12-12T12:06:04.450499+00:00",
+  "motivo": "Reserva nueva para evaluar después de la selección few-shot por validación; comparación inicial conservada como histórico.",
+  "seleccion_congelada_sha256": "892a11a160bb8f561cb9043b106794aa2f830ab00dd39b10eb9aff551188033f",
+  "seleccion_congelada_utc": "2026-12-12T12:06:03.960273+00:00",
+  "casos": 30,
+  "sha256_test": "fda4491e3766360146bfd374b939d13d419aa0bce39bc0dc1b0f1c3b65357209",
+  "train_y_validacion_sin_cambios": true,
+  "adaptador_reutilizado_sin_reentrenar": true
+}

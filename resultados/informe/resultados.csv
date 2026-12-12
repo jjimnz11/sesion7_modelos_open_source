@@ -1,0 +1,211 @@
+id,condicion,model,provider,ruta,latencia_s,tokens_entrada,tokens_salida,coste_usd,error,respuesta_original,json_valido,esquema_valido,categoria_correcta,prioridad_correcta,ambas_correctas
+RES-01,qwen_base,Qwen/Qwen3-0.6B,,,2.8839475419954397,279,58,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El sistema de identidad está rechazando la clave de usuario multiple veces, lo que indica un fallo en la validación de la credenciales.""
+}",True,True,False,False,False
+RES-02,qwen_base,Qwen/Qwen3-0.6B,,,2.4657369169872254,277,60,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La aplicación de autenticación no está vinculando tu cuenta, lo que afecta tu acceso a la plataforma. Pide ayuda al soporte para resolver el problema.""
+}",True,True,False,False,False
+RES-03,qwen_base,Qwen/Qwen3-0.6B,,,2.294400457991287,273,53,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La invitación a tu cuenta nueva indica que el enlace no es válido. Por favor, revisa el enlace y completa el acceso.""
+}",True,True,True,False,False
+RES-04,qwen_base,Qwen/Qwen3-0.6B,,,1.9089149170322344,276,47,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La situación es crítica. Todos los usuarios no pueden autenticarse. Pide una aclaración breve.""
+}",True,True,False,True,False
+RES-05,qwen_base,Qwen/Qwen3-0.6B,,,2.6057808329933323,274,60,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El perfil de la persona privada se ha identificado como no confiable, lo que podría afectar su acceso a la plataforma. Pide una aclaración breve.""
+}",True,True,False,True,False
+RES-06,qwen_base,Qwen/Qwen3-0.6B,,,1.9369029579684138,276,47,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La promoción ha perdido los permisos de acceso al aula, y nadie puede entrar.""
+}",True,True,False,True,False
+RES-07,qwen_base,Qwen/Qwen3-0.6B,,,2.438613542006351,276,55,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Puede activar una llave física como segundo factor de su cuenta, pero no se puede garantizar que se cumple con los requisitos de seguridad.""
+}",True,True,False,False,False
+RES-08,qwen_base,Qwen/Qwen3-0.6B,,,2.2375292499782518,274,51,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Puedes revisar las sesiones abiertas en la opción 'Sesiones Abiertas' de tu perfil educativo.""
+}",True,True,False,False,False
+RES-09,qwen_base,Qwen/Qwen3-0.6B,,,2.160493500006851,277,49,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El recibo de la comisión no coincide con el precio que acepté. Pide una aclaración breve.""
+}",True,True,False,False,False
+RES-10,qwen_base,Qwen/Qwen3-0.6B,,,2.3244349169544876,275,53,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La tarjeta no se ha aplicado al importe de la matrícula que contrataron. Pide una aclaración breve.""
+}",True,True,False,True,False
+RES-11,qwen_base,Qwen/Qwen3-0.6B,,,2.443394709029235,276,55,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La cuota mensual está actualmente impagada, pero por favor verifique su estado en la plataforma educativa para confirmar la situación.""
+}",True,True,False,False,False
+RES-12,qwen_base,Qwen/Qwen3-0.6B,,,1.9257212919765152,270,44,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La factura tiene un número fiscal incorrecto. Solicite rectificación al administrador de la plataforma.""
+}",True,True,True,False,False
+RES-13,qwen_base,Qwen/Qwen3-0.6B,,,1.8155010410118848,272,45,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La mensualidad adicional no corresponde al grupo de usuarios. Pide aclaración breve.""
+}",True,True,True,True,True
+RES-14,qwen_base,Qwen/Qwen3-0.6B,,,1.708214875019621,273,40,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La consulta está en estado normal, no hay bloqueo o error en la acción.""
+}",True,True,False,False,False
+RES-15,qwen_base,Qwen/Qwen3-0.6B,,,2.026969750004355,277,48,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay datos disponibles para confirmar el precio incluye impuestos. Puedes verificarlo en la plataforma educativa.""
+}",True,True,False,False,False
+RES-16,qwen_base,Qwen/Qwen3-0.6B,,,1.637760707992129,278,39,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No, no ofrecemos descuentos por contratar dos cursos juntos.""
+}",True,True,False,False,False
+RES-17,qwen_base,Qwen/Qwen3-0.6B,,,2.375546374998521,278,56,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El botón de confirmar está bloqueado. Puede que haya un error en la plataforma o necesite contactar a un técnico para resolverlo.""
+}",True,True,True,False,False
+RES-18,qwen_base,Qwen/Qwen3-0.6B,,,2.100342500023544,274,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""El archivo de apuntes no se descargó o no se pudo leer. Pide una aclaración breve.""
+}",True,True,False,False,False
+RES-19,qwen_base,Qwen/Qwen3-0.6B,,,1.7806084590265527,274,44,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El sistema elimina la información al guardar, por lo que no puede entregar tu ejercicio.""
+}",True,True,True,False,False
+RES-20,qwen_base,Qwen/Qwen3-0.6B,,,1.8397347499849275,275,43,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El error de servidor afecta a todos los usuarios. Pide ayuda al administrador.""
+}",True,True,True,True,True
+RES-21,qwen_base,Qwen/Qwen3-0.6B,,,2.4042049999698065,276,57,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La herramienta de ejercicios no está respondiendo a la promoción. Puede que haya un error en la plataforma o en la configuración.""
+}",True,True,True,True,True
+RES-22,qwen_base,Qwen/Qwen3-0.6B,,,2.4933486249647103,279,59,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La descarga de recursos del aula incluye documentos con teléfonos privados de otros alumnos que no deberían mostrarse. Pide una aclaración breve.""
+}",True,True,False,False,False
+RES-23,qwen_base,Qwen/Qwen3-0.6B,,,1.746280665975064,280,43,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La interfaz del reproductor no presenta problemas, pero se pueden mejorar para mayor estabilidad.""
+}",True,True,False,False,False
+RES-24,qwen_base,Qwen/Qwen3-0.6B,,,2.1016208329820074,277,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La barra de progreso del video muestra un porcentaje erróneo, pero el contenido se reproduce correctamente sin bloqueo.""
+}",True,True,False,False,False
+RES-25,qwen_base,Qwen/Qwen3-0.6B,,,1.6937724159797654,266,36,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La fecha prevista es el 15 de octubre.""
+}",True,True,True,False,False
+RES-26,qwen_base,Qwen/Qwen3-0.6B,,,1.7394275830010884,269,40,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay información disponible sobre una sesión de orientación profesional al finalizar el programa.""
+}",True,True,True,False,False
+RES-27,qwen_base,Qwen/Qwen3-0.6B,,,1.7555104580242187,268,43,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No se ha proporcionado un justificante de asistencia a las sesiones en directo.""
+}",True,True,True,False,False
+RES-28,qwen_base,Qwen/Qwen3-0.6B,,,2.3495328340213746,269,55,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No tengo información específica sobre libros recomendados para repasar los conceptos antes de empezar el programa. Por favor, proporciona más detalles si es necesario.""
+}",True,True,True,False,False
+RES-29,qwen_base,Qwen/Qwen3-0.6B,,,1.4879333749995567,273,36,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Gracias por la explicación. No necesito más ayuda.""
+}",True,True,True,False,False
+RES-30,qwen_base,Qwen/Qwen3-0.6B,,,1.7143178330152296,276,39,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Pide una aclaración breve sobre qué necesitas ayuda con el curso.""
+}",True,True,True,False,False
+RES-01,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9602264999994077,515,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y la función afectada para revisar el problema.""}",True,True,False,True,False
+RES-02,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9352230000076815,513,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de autenticación y la situación actual para revisar el problema.""}",True,True,False,True,False
+RES-03,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.790719624958001,509,36,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el enlace y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-04,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.465275541995652,512,46,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de autenticación y el motivo por el que no se puede iniciar sesión, sin compartir tu contraseña.""}",True,True,False,True,False
+RES-05,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7650138330063783,510,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y la función afectada para revisar el problema.""}",True,True,False,False,False
+RES-06,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.911982582998462,512,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el estado del sistema y la causa del problema para revisar la incidencia.""}",True,True,False,True,False
+RES-07,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.827182833047118,512,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,False,False,False
+RES-08,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0364084159955382,510,42,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el nombre del usuario y el nombre de la clase para revisar las sesiones abiertas.""}",True,True,False,True,False
+RES-09,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9850097500020638,513,43,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el motivo de la comisión y el importe para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-10,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0834541249787435,511,43,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el importe aplicado y la fecha de pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-11,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.081172791949939,512,44,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el estado de la cuota y la fecha de pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-12,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.908537957991939,506,38,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el número fiscal y la fecha de la compra para solicitar la rectificación.""}",True,True,True,True,True
+RES-13,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0167188749765046,508,44,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el tipo de mensualidad y la fecha de pago para revisar la incidencia de facturación.""}",True,True,True,False,False
+RES-14,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0764178330427967,509,43,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""La información se descarga, pero no se puede compartir con terceros. Pide una aclaración breve.""}",True,True,False,False,False
+RES-15,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9777359170257114,513,43,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el tipo de pago y el monto del pago para revisar la incidencia de facturación.""}",True,True,False,True,False
+RES-16,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7831115840235725,514,35,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la información necesaria para que te ayudemos con la consulta.""}",True,True,False,True,False
+RES-17,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9332438329583965,514,42,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error del botón de confirmar y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-18,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.118980667029973,510,44,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el tipo de archivo y la ubicación del contenido para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-19,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7600813750177622,510,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error del editor y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-20,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.853198875032831,511,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error del servidor y la situación del grupo para revisar el problema.""}",True,True,True,True,True
+RES-21,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7612734170397744,512,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,False,False
+RES-22,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.102109291998204,515,44,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el tipo de documento y la ubicación del contenido para revisar la incidencia de facturación.""}",True,True,True,False,False
+RES-23,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0437694580177777,516,44,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y el problema del reproductor para revisar la incidencia de tecnico.""}",True,True,True,False,False
+RES-24,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.0380019579897635,513,42,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y la causa del problema para revisar la incidencia de tecnico.""}",True,True,True,False,False
+RES-25,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7643250830005854,502,38,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la fecha y el horario de la sesión de bienvenida del siguiente grupo.""}",True,True,True,True,True
+RES-26,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.7226929999887943,505,36,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica si hay una sesión de orientación profesional al finalizar el programa.""}",True,True,True,True,True
+RES-27,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.80790174996946,504,39,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica si se entrega un justificante de asistencia en directo y su forma.""}",True,True,True,True,True
+RES-28,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.8802597080357373,505,41,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""No se puede responder a esta pregunta, ya que no se proporciona información sobre los libros recomendados.""}",True,True,True,True,True
+RES-29,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.9727091249660589,509,41,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Gracias por la explicación. Si necesitas ayuda con algo más, no dudes en contactarme.""}",True,True,True,True,True
+RES-30,qwen_fewshot,Qwen/Qwen3-0.6B,,,1.6053146659978665,512,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+RES-01,qwen_lora,Qwen/Qwen3-0.6B,,,1.9506589999655262,279,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-02,qwen_lora,Qwen/Qwen3-0.6B,,,1.823179208964575,277,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-03,qwen_lora,Qwen/Qwen3-0.6B,,,1.8670031250221655,273,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-04,qwen_lora,Qwen/Qwen3-0.6B,,,1.9238752080127597,276,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-05,qwen_lora,Qwen/Qwen3-0.6B,,,1.8336202499922365,274,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-06,qwen_lora,Qwen/Qwen3-0.6B,,,1.8466596250073053,276,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-07,qwen_lora,Qwen/Qwen3-0.6B,,,1.9010448749759234,276,40,,,"{""categoria"": ""acceso"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+RES-08,qwen_lora,Qwen/Qwen3-0.6B,,,1.8061841660528444,274,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,False,True,False
+RES-09,qwen_lora,Qwen/Qwen3-0.6B,,,1.9746540829655714,277,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-10,qwen_lora,Qwen/Qwen3-0.6B,,,1.8963499999954365,275,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-11,qwen_lora,Qwen/Qwen3-0.6B,,,1.940953208017163,276,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-12,qwen_lora,Qwen/Qwen3-0.6B,,,1.9312337909941562,270,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-13,qwen_lora,Qwen/Qwen3-0.6B,,,1.9372199999634176,272,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,False,False
+RES-14,qwen_lora,Qwen/Qwen3-0.6B,,,1.8916443749913014,273,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-15,qwen_lora,Qwen/Qwen3-0.6B,,,1.9859687910065986,277,42,,,"{""categoria"": ""facturacion"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-16,qwen_lora,Qwen/Qwen3-0.6B,,,1.9356895000091754,278,42,,,"{""categoria"": ""facturacion"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+RES-17,qwen_lora,Qwen/Qwen3-0.6B,,,1.7995902910479344,278,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-18,qwen_lora,Qwen/Qwen3-0.6B,,,1.7718539999914356,274,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-19,qwen_lora,Qwen/Qwen3-0.6B,,,1.8069545829785056,274,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-20,qwen_lora,Qwen/Qwen3-0.6B,,,1.7603102090070024,275,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-21,qwen_lora,Qwen/Qwen3-0.6B,,,1.7773303749854676,276,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-22,qwen_lora,Qwen/Qwen3-0.6B,,,1.7962414170033298,279,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-23,qwen_lora,Qwen/Qwen3-0.6B,,,1.813389000017196,280,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-24,qwen_lora,Qwen/Qwen3-0.6B,,,1.8660073750070296,277,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+RES-25,qwen_lora,Qwen/Qwen3-0.6B,,,1.6136609169770963,266,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+RES-26,qwen_lora,Qwen/Qwen3-0.6B,,,1.6001573749817908,269,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+RES-27,qwen_lora,Qwen/Qwen3-0.6B,,,1.9664038749760948,268,40,,,"{""categoria"": ""acceso"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,False,True,False
+RES-28,qwen_lora,Qwen/Qwen3-0.6B,,,1.6574257500469685,269,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+RES-29,qwen_lora,Qwen/Qwen3-0.6B,,,1.6399655839777552,273,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+RES-30,qwen_lora,Qwen/Qwen3-0.6B,,,1.6017522500478663,276,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True

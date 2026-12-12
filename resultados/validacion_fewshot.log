@@ -1,0 +1,131 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<07:51,  1.52s/it]Loading weights:  65%|██████▌   | 203/311 [00:01<00:00, 172.59it/s]Loading weights: 100%|██████████| 311/311 [00:02<00:00, 137.54it/s]Loading weights: 100%|██████████| 311/311 [00:02<00:00, 118.22it/s]
+base_validacion VA-01
+base_validacion VA-02
+base_validacion VA-03
+base_validacion VA-04
+base_validacion VA-05
+base_validacion VA-06
+base_validacion VA-07
+base_validacion VA-08
+base_validacion VA-09
+base_validacion VA-10
+base_validacion VA-11
+base_validacion VA-12
+base_validacion VA-13
+base_validacion VA-14
+base_validacion VA-15
+base_validacion VA-16
+base_validacion VA-17
+base_validacion VA-18
+base_validacion VA-19
+base_validacion VA-20
+base_validacion VA-21
+base_validacion VA-22
+base_validacion VA-23
+base_validacion VA-24
+base_validacion VA-25
+base_validacion VA-26
+base_validacion VA-27
+base_validacion VA-28
+base_validacion VA-29
+base_validacion VA-30
+cuatro_ejemplos VA-01
+cuatro_ejemplos VA-02
+cuatro_ejemplos VA-03
+cuatro_ejemplos VA-04
+cuatro_ejemplos VA-05
+cuatro_ejemplos VA-06
+cuatro_ejemplos VA-07
+cuatro_ejemplos VA-08
+cuatro_ejemplos VA-09
+cuatro_ejemplos VA-10
+cuatro_ejemplos VA-11
+cuatro_ejemplos VA-12
+cuatro_ejemplos VA-13
+cuatro_ejemplos VA-14
+cuatro_ejemplos VA-15
+cuatro_ejemplos VA-16
+cuatro_ejemplos VA-17
+cuatro_ejemplos VA-18
+cuatro_ejemplos VA-19
+cuatro_ejemplos VA-20
+cuatro_ejemplos VA-21
+cuatro_ejemplos VA-22
+cuatro_ejemplos VA-23
+cuatro_ejemplos VA-24
+cuatro_ejemplos VA-25
+cuatro_ejemplos VA-26
+cuatro_ejemplos VA-27
+cuatro_ejemplos VA-28
+cuatro_ejemplos VA-29
+cuatro_ejemplos VA-30
+seis_ejemplos VA-01
+seis_ejemplos VA-02
+seis_ejemplos VA-03
+seis_ejemplos VA-04
+seis_ejemplos VA-05
+seis_ejemplos VA-06
+seis_ejemplos VA-07
+seis_ejemplos VA-08
+seis_ejemplos VA-09
+seis_ejemplos VA-10
+seis_ejemplos VA-11
+seis_ejemplos VA-12
+seis_ejemplos VA-13
+seis_ejemplos VA-14
+seis_ejemplos VA-15
+seis_ejemplos VA-16
+seis_ejemplos VA-17
+seis_ejemplos VA-18
+seis_ejemplos VA-19
+seis_ejemplos VA-20
+seis_ejemplos VA-21
+seis_ejemplos VA-22
+seis_ejemplos VA-23
+seis_ejemplos VA-24
+seis_ejemplos VA-25
+seis_ejemplos VA-26
+seis_ejemplos VA-27
+seis_ejemplos VA-28
+seis_ejemplos VA-29
+seis_ejemplos VA-30
+{
+  "congelado_utc": "2026-12-12T12:06:03.960273+00:00",
+  "seleccion": "cuatro_ejemplos",
+  "ids": [
+    "TR-001",
+    "TR-061",
+    "TR-121",
+    "TR-181"
+  ],
+  "criterio": "Máximo acierto conjunto; desempate por esquema válido, después menos ejemplos y orden de candidatos.",
+  "resultados_validacion": {
+    "base_validacion": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 14,
+      "prioridad_correcta": 5,
+      "ambas_correctas": 3
+    },
+    "cuatro_ejemplos": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 20,
+      "prioridad_correcta": 17,
+      "ambas_correctas": 13
+    },
+    "seis_ejemplos": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 20,
+      "prioridad_correcta": 18,
+      "ambas_correctas": 13
+    }
+  },
+  "sha256_train": "a7b4d36c89b85c71dbf01060a1cddbba9ad580f55786ecee88d8905e49ef0be0",
+  "sha256_validacion": "f39fb6ec85c0c6ca014a5b86342a60a0f15aab45d3a554525b4cc7c5261b3b57",
+  "test_reserva_creado": false
+}

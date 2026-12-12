@@ -1,0 +1,6 @@
+.venv/
+.cache/
+historico/
+__pycache__/
+.env
+.ipynb_checkpoints/

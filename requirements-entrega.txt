@@ -1,0 +1,2 @@
+# Ejecución reproducible del notebook; el entrenamiento usa el lock de entrenamiento.
+nbclient==0.10.2

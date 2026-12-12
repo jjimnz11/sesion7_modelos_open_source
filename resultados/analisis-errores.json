@@ -1,0 +1,59 @@
+{
+  "criterio": "Primeros tres errores de LoRA en orden de test. Análisis posterior; no se modificó el sistema tras test.",
+  "casos": [
+    {
+      "id": "RES-08",
+      "incidencia": "Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.",
+      "objetivo": {
+        "categoria": "acceso",
+        "prioridad": "baja",
+        "respuesta": "Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña."
+      },
+      "respuesta_original": "{\"categoria\": \"tecnico\", \"prioridad\": \"baja\", \"respuesta\": \"Indica la función afectada y el mensaje de error para revisar el problema.\"}",
+      "valoracion": {
+        "json_valido": true,
+        "categoria_correcta": false,
+        "prioridad_correcta": true,
+        "ambas_correctas": false,
+        "esquema_valido": true,
+        "motivo": null
+      }
+    },
+    {
+      "id": "RES-13",
+      "incidencia": "A todos los miembros del grupo nos han cargado una mensualidad adicional que no correspondía.",
+      "objetivo": {
+        "categoria": "facturacion",
+        "prioridad": "alta",
+        "respuesta": "Indica el concepto y la fecha del pago para revisar la incidencia de facturación."
+      },
+      "respuesta_original": "{\"categoria\": \"facturacion\", \"prioridad\": \"media\", \"respuesta\": \"Indica el concepto y la fecha del pago para revisar la incidencia de facturación.\"}",
+      "valoracion": {
+        "json_valido": true,
+        "categoria_correcta": true,
+        "prioridad_correcta": false,
+        "ambas_correctas": false,
+        "esquema_valido": true,
+        "motivo": null
+      }
+    },
+    {
+      "id": "RES-27",
+      "incidencia": "¿Se entrega algún justificante de asistencia a las sesiones en directo?",
+      "objetivo": {
+        "categoria": "consulta",
+        "prioridad": "baja",
+        "respuesta": "Indica qué información necesitas para poder ayudarte con la consulta."
+      },
+      "respuesta_original": "{\"categoria\": \"acceso\", \"prioridad\": \"baja\", \"respuesta\": \"Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.\"}",
+      "valoracion": {
+        "json_valido": true,
+        "categoria_correcta": false,
+        "prioridad_correcta": true,
+        "ambas_correctas": false,
+        "esquema_valido": true,
+        "motivo": null
+      }
+    }
+  ]
+}

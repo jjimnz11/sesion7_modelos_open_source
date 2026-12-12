@@ -1,0 +1,10 @@
+{
+  "repo": "jjimnz11/s7-qwen-soporte",
+  "private": false,
+  "verificado_utc": "2026-12-12T12:11:59.915429+00:00",
+  "metodo": "Consulta pública de la API y lectura del adapter_config.json sin autenticación",
+  "api_url": "https://huggingface.co/api/models/jjimnz11/s7-qwen-soporte",
+  "http_estado": 200,
+  "config_http_estado": 200,
+  "revision_actual": "fc842c2b6bd7635c560a7be9105585869fe4bcaa"
+}

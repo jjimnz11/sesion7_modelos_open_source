@@ -1,0 +1,11 @@
+test_datos_sin_modificar (test_entrega.EntregaS7.test_datos_sin_modificar) ... ok
+test_detecta_fuga_de_familias (test_entrega.EntregaS7.test_detecta_fuga_de_familias) ... ok
+test_error_sigue_en_denominador (test_entrega.EntregaS7.test_error_sigue_en_denominador) ... ok
+test_fewshot_solo_train (test_entrega.EntregaS7.test_fewshot_solo_train) ... ok
+test_no_sobrescribe_adaptador (test_entrega.EntregaS7.test_no_sobrescribe_adaptador) ... ok
+test_sin_reparacion_y_metricas_separadas (test_entrega.EntregaS7.test_sin_reparacion_y_metricas_separadas) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK

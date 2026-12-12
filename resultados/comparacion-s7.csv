@@ -1,0 +1,4 @@
+condicion,casos,json_valido,esquema_valido,categoria_correcta,prioridad_correcta,ambas_correctas,latencia_mediana_s,errores
+qwen_base,30,30,30,13,7,3,2.0636561250139493,0
+qwen_fewshot,30,30,30,20,22,15,1.934233416483039,0
+qwen_lora,30,30,30,28,29,27,1.840139937499771,0
