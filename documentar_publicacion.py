@@ -33,4 +33,6 @@ La evidencia de la recarga está en `material/evidencias/huggingface-recarga.jso
  nb['cells']=[c for c in nb['cells'] if c.get('id')!='s7-publicacion-hf']
  nb['cells'].append({'cell_type':'markdown','id':'s7-publicacion-hf','metadata':{},'source':('## 8. Publicación y recarga desde Hugging Face\n\n'+text).splitlines(keepends=True)})
  path.write_text(json.dumps(nb,ensure_ascii=False,indent=1)+'\n')
+ from actualizar_readme import actualizar
+ actualizar()
 if __name__=='__main__':documentar()

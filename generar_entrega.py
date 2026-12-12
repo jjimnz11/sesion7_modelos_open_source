@@ -188,5 +188,7 @@ display(percentages.round(2))
  documentar_validacion()
  from documentar_publicacion import documentar
  documentar()
+ from actualizar_readme import actualizar
+ actualizar()
  print(table)
 if __name__=='__main__':main()

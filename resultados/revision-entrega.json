@@ -1,0 +1,31 @@
+{
+  "fecha_utc": "2026-12-12T18:39:10.672672+00:00",
+  "comprobaciones": [
+    {
+      "comando": "python -m pip check",
+      "exit_code": 0
+    },
+    {
+      "comando": "python comprobar.py",
+      "exit_code": 0
+    },
+    {
+      "comando": "python -m unittest test_entrega -v",
+      "exit_code": 0
+    },
+    {
+      "comando": "python entrenar.py --help",
+      "exit_code": 0
+    },
+    {
+      "comando": "python scripts/evaluar_qwen.py --help",
+      "exit_code": 0
+    }
+  ],
+  "datos": "240/30/30 y 6 desarrollo; manifiesto verificado",
+  "metricas": "Recalculadas desde las 90 salidas de test y las 90 de validación; coinciden",
+  "notebook": "Ejecutado completo sin errores con RUN_TRAINING y RUN_EVALUATION en False",
+  "evidencias_originales": "Datos, pesos, salidas y entrenamiento sin cambios",
+  "readme": "Actualizado desde evidencias; separa inspección de nuevas ejecuciones",
+  "entorno_local": "~/Desktop/envs/s7-finetuning"
+}

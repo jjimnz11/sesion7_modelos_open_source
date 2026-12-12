@@ -6,6 +6,6 @@ test_no_sobrescribe_adaptador (test_entrega.EntregaS7.test_no_sobrescribe_adapta
 test_sin_reparacion_y_metricas_separadas (test_entrega.EntregaS7.test_sin_reparacion_y_metricas_separadas) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.009s
+Ran 6 tests in 0.012s
 
 OK
